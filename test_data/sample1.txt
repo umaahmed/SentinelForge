@@ -1,0 +1,60 @@
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.
+
+This is a test file for our scanner.
+My email is test-user@example.com (Risk: LOW)
+My Karachi office number is 0300-1234567 (Risk: MEDIUM)
+My fake credit card is 4111 1111 1111 1111 (Risk: HIGH)
+This line is just normal text and should be ignored.

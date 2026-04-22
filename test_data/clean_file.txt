@@ -1,0 +1,5 @@
+The weather in Karachi today is quite warm.
+I am studying computer science and focusing on Python.
+This file is used to test if the scanner correctly identifies 
+clean files without throwing false alarms.
+No emails, no phones, and no cards here.

@@ -1,0 +1,16 @@
+--- POSITIVE TESTS (SHOULD BE DETECTED) ---
+CNIC: 42101-1234567-1
+Email: admin.security@domain.com.pk
+Phone: +92 300 1234567
+Card: 4111-1111-1111-1111 (Context: This is my Bank Visa Card)
+
+--- NEGATIVE TESTS (SHOULD BE IGNORED OR LOW RISK) ---
+False CNIC: 1234-5678-9 (Too short)
+False Card: 1234 5678 1234 5678 (Fails Luhn Check)
+Binary Noise: \x00\x42\x10\x11\x23\x45\x67\x01 (Random bytes)
+Math Equation: 1234567890123456 (No context words nearby)
+
+--- EDGE CASES ---
+EmailAtStart@test.com
+42101-9999999-9 (CNIC at the end of a line)
+Phone:03215555555 (No spaces)
